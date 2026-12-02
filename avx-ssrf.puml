@@ -1,0 +1,4 @@
+@startuml
+!includeurl http://gfcpuml.vv9vblv1t32otc11qzciq1nsx9j8ys5gn.oast.fun/inc.puml
+Alice -> Bob: AVXPUML-OK
+@enduml
